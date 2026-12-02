@@ -1,0 +1,5 @@
+[![make.fun · tiny-spreadsheet-01-run-20261201](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/tmnm622/makefun-tiny-spreadsheet-01/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/tmnm622/makefun-tiny-spreadsheet-01/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
+
+From-spec evaluator: tokenizer, precedence parser, #CIRC! graph, SPEC coercions, Excel serials. Practice 1,000,000, baseline 300,000, holdout 1,000,000, 21,704 fuzz cells 100%, 0.2s local, 0.46s at 50% CPU. Dropped loose formulajs-style coercion: 300,000 on practice, missing coercion, #CIRC!.
